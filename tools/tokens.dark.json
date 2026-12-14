@@ -1,0 +1,41 @@
+{
+  "$description": "FontRescue dark scheme. Overrides for semantic colors of design/tokens.json (Arts Unique Design Tokens v1.0), derived from the Spectrum 2 gray scale. Everything not listed here is taken from tokens.json unchanged. Text contrast stays at WCAG AAA against bg-base; tools/build_theme.py checks it.",
+  "semantic": {
+    "color": {
+      "background": {
+        "base":          { "$type": "color", "$value": "#131313" },
+        "layer-1":       { "$type": "color", "$value": "#1F1F1F" },
+        "layer-2":       { "$type": "color", "$value": "#2C2C2C" },
+        "inverse":       { "$type": "color", "$value": "#F8F8F8" },
+        "accent-subtle": { "$type": "color", "$value": "#0D2847" }
+      },
+      "text": {
+        "heading":    { "$type": "color", "$value": "#F8F8F8" },
+        "body":       { "$type": "color", "$value": "#E9E9E9" },
+        "subdued":    { "$type": "color", "$value": "#C6C6C6" },
+        "inverse":    { "$type": "color", "$value": "#FFFFFF", "$description": "Text on accent buttons" },
+        "link":       { "$type": "color", "$value": "#96CEFD" },
+        "link-hover": { "$type": "color", "$value": "#E0F2FF" },
+        "accent":     { "$type": "color", "$value": "#96CEFD" },
+        "negative":   { "$type": "color", "$value": "#FF9C8A" },
+        "positive":   { "$type": "color", "$value": "#78E59A" }
+      },
+      "border": {
+        "subtle":   { "$type": "color", "$value": "#393939" },
+        "default":  { "$type": "color", "$value": "#8F8F8F" },
+        "strong":   { "$type": "color", "$value": "#E9E9E9" },
+        "focus":    { "$type": "color", "$value": "#147AF3" },
+        "negative": { "$type": "color", "$value": "#FF9C8A" },
+        "positive": { "$type": "color", "$value": "#78E59A" }
+      },
+      "action": {
+        "accent":        { "$type": "color", "$value": "#0265DC", "$description": "White text reaches 5.4:1; #147AF3 would only reach 4.1:1" },
+        "accent-hover":  { "$type": "color", "$value": "#0054B6" },
+        "accent-active": { "$type": "color", "$value": "#004491" },
+        "primary":       { "$type": "color", "$value": "#E9E9E9" },
+        "primary-hover": { "$type": "color", "$value": "#FFFFFF" },
+        "quiet-hover":   { "$type": "color", "$value": "#2C2C2C" }
+      }
+    }
+  }
+}

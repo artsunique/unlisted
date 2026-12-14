@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Unlisted</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <span class="brand">Unlisted<small data-i18n="tagline"></small></span>
+      <nav>
+        <button data-tab="overview" class="on" data-i18n="nav.overview"></button>
+        <button data-tab="setup" data-i18n="nav.setup"></button>
+        <button data-tab="brokers" data-i18n="nav.brokers"></button>
+        <button data-tab="letters" data-i18n="nav.letters"></button>
+        <button data-tab="send" data-i18n="nav.send"></button>
+        <button data-tab="help" data-i18n="nav.help"></button>
+      </nav>
+      <div class="lang" role="group" aria-label="Sprache / Language">
+        <button data-lang="de">DE</button><button data-lang="en">EN</button>
+      </div>
+    </div>
+  </header>
+  <div id="flash" role="status" hidden></div>
+
+  <main>
+    <section id="overview" class="tab on">
+      <p class="eyebrow" data-i18n="overview.eyebrow"></p>
+      <h1 data-i18n="overview.title"></h1>
+      <div class="hero"><p id="hello" class="lead"></p></div>
+      <div id="stats" class="cards"></div>
+      <h2 data-i18n="overview.byState"></h2>
+      <div class="table-wrap"><table id="by-state"></table></div>
+      <p class="muted" data-i18n="overview.note"></p>
+      <p class="muted"><span data-i18n="overview.home"></span> <code id="home"></code></p>
+    </section>
+
+    <section id="setup" class="tab">
+      <p class="eyebrow" data-i18n="setup.eyebrow"></p>
+      <h1 data-i18n="setup.title"></h1>
+      <p class="lead" data-i18n="setup.lead"></p>
+      <form id="profile-form">
+        <label><span data-i18n="setup.name"></span><input name="name" required autocomplete="name"></label>
+        <label><span data-i18n="setup.email"></span><input name="email" type="email" required><span class="hint" data-i18n="setup.emailHint"></span></label>
+        <label><span data-i18n="setup.email2"></span><input name="email2"><span class="hint" data-i18n="setup.email2Hint"></span></label>
+        <label class="check"><input name="reply_only" type="checkbox"> <span data-i18n="setup.replyOnly"></span></label>
+        <label><span data-i18n="setup.alias"></span><input name="alias_domain" placeholder="optout.example.com"><span class="hint" data-i18n="setup.aliasHint"></span></label>
+        <div class="row">
+          <label><span data-i18n="setup.city"></span><input name="city"></label>
+          <label><span data-i18n="setup.region"></span><input name="region"></label>
+          <label><span data-i18n="setup.country"></span><input name="country"></label>
+        </div>
+        <label><span data-i18n="setup.place"></span><select name="place" id="place"></select><span class="hint" data-i18n="setup.placeHint"></span></label>
+        <div class="actions"><button type="submit" class="btn accent" data-i18n="setup.save"></button></div>
+      </form>
+    </section>
+
+    <section id="brokers" class="tab">
+      <p class="eyebrow" data-i18n="brokers.eyebrow"></p>
+      <h1 data-i18n="brokers.title"></h1>
+      <div class="toolbar">
+        <select id="region" aria-label="Region"></select>
+        <input id="broker-search" data-i18n-placeholder="brokers.search">
+        <button id="write" class="btn accent" data-i18n="brokers.write"></button>
+      </div>
+      <p class="muted" id="broker-count"></p>
+      <div class="table-wrap"><table id="broker-table"><thead><tr>
+        <th data-i18n="col.name"></th><th data-i18n="col.contact"></th><th data-i18n="col.region"></th><th data-i18n="col.state"></th><th></th>
+      </tr></thead><tbody></tbody></table></div>
+    </section>
+
+    <section id="letters" class="tab">
+      <p class="eyebrow" data-i18n="letters.eyebrow"></p>
+      <h1 data-i18n="letters.title"></h1>
+      <div class="toolbar">
+        <input id="request-search" data-i18n-placeholder="letters.search">
+        <button id="open-outbox" class="btn" data-i18n="letters.outbox"></button>
+      </div>
+      <div class="split">
+        <div class="table-wrap"><table id="request-table"><thead><tr>
+          <th data-i18n="col.ref"></th><th data-i18n="col.company"></th><th data-i18n="col.state"></th><th data-i18n="col.sent"></th><th data-i18n="col.due"></th>
+        </tr></thead><tbody></tbody></table></div>
+        <article id="letter" class="letter muted" data-i18n="letters.pick"></article>
+      </div>
+    </section>
+
+    <section id="send" class="tab">
+      <p class="eyebrow" data-i18n="send.eyebrow"></p>
+      <h1 data-i18n="send.title"></h1>
+      <div class="hero"><p class="lead" id="waiting"></p></div>
+      <div class="panel">
+        <h2 data-i18n="send.smtpTitle"></h2>
+        <p class="muted" data-i18n="send.smtpLead"></p>
+        <form id="smtp-form">
+          <div class="row">
+            <label><span data-i18n="send.host"></span><input name="host" placeholder="smtp.gmail.com"></label>
+            <label><span data-i18n="send.port"></span><input name="port" type="number" min="0" max="65535" placeholder="587"></label>
+            <label><span data-i18n="send.user"></span><input name="user"></label>
+          </div>
+          <p class="muted" id="smtp-resolved"></p>
+          <label><span data-i18n="send.password"></span><input name="password" type="password" autocomplete="off" data-i18n-placeholder="send.passwordPh"></label>
+          <label class="check"><input name="remember" type="checkbox"> <span data-i18n="send.remember"></span></label>
+          <div class="actions">
+            <button type="submit" class="btn accent" id="send-now" data-i18n="send.now"></button>
+            <button type="button" class="btn" id="forget" data-i18n="send.forget"></button>
+          </div>
+        </form>
+        <pre id="send-report" hidden></pre>
+      </div>
+      <div class="panel">
+        <h2 data-i18n="send.pageTitle"></h2>
+        <p class="muted" data-i18n="send.pageLead"></p>
+        <div class="actions">
+          <button id="send-page" class="btn" data-i18n="send.openPage"></button>
+          <button id="mark-all" class="btn" data-i18n="send.markAll"></button>
+        </div>
+      </div>
+    </section>
+
+    <section id="help" class="tab">
+      <p class="eyebrow" data-i18n="help.eyebrow"></p>
+      <h1 data-i18n="help.title"></h1>
+      <div class="help-nav">
+        <button class="btn small on" data-help="howto" data-i18n="help.howto"></button>
+        <button class="btn small" data-help="faq" data-i18n="help.faq"></button>
+        <button class="btn small" data-help="credits" data-i18n="help.credits"></button>
+      </div>
+      <div id="help-howto" class="help-page on" data-i18n-html="howto"></div>
+      <div id="help-faq" class="help-page" data-i18n-html="faq"></div>
+      <div id="help-credits" class="help-page credits" data-i18n-html="credits"></div>
+    </section>
+  </main>
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

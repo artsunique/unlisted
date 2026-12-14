@@ -1,0 +1,18 @@
+[package]
+name = "fdb-core"
+description = "Core of a Rust port of fuck_data_brokers: profile, broker list, letters, drafts, sending."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+lettre = { version = "0.11", default-features = false, features = ["builder", "smtp-transport", "native-tls", "hostname"] }
+keyring = "4"
+getrandom = "0.3"
+urlencoding = "2"
+regex = "1"
+
+[dev-dependencies]
+tempfile = "3"
