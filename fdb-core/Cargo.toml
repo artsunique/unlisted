@@ -1,6 +1,6 @@
 [package]
 name = "fdb-core"
-description = "Core of a Rust port of fuck_data_brokers: profile, broker list, letters, drafts, sending."
+description = "Core of a Rust port of f-ck_data_brokers: profile, broker list, letters, drafts, sending."
 version.workspace = true
 edition.workspace = true
 license.workspace = true

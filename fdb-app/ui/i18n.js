@@ -85,7 +85,7 @@ const I18N = {
     credits: `
 <h2>Grundlage</h2>
 <ul>
-  <li><strong>fuck_data_brokers</strong> von The fuck_data_brokers contributors, MIT-Lizenz. Briefe, Gesetzestexte, Broker-Listen und Abläufe stammen aus diesem Projekt. <a href="https://github.com/gary23w/f-ck_data_brokers" data-external>github.com/gary23w/f-ck_data_brokers</a></li>
+  <li><strong>f-ck_data_brokers</strong> von The f-ck_data_brokers contributors, MIT-Lizenz. Briefe, Gesetzestexte, Broker-Listen und Abläufe stammen aus diesem Projekt. <a href="https://github.com/gary23w/f-ck_data_brokers" data-external>github.com/gary23w/f-ck_data_brokers</a></li>
   <li>Broker-Register: California Privacy Protection Agency, Oregon Division of Financial Regulation, Texas Secretary of State.</li>
 </ul>
 <h2>Gestaltung</h2>
@@ -185,7 +185,7 @@ const I18N = {
     credits: `
 <h2>Built on</h2>
 <ul>
-  <li><strong>fuck_data_brokers</strong> by The fuck_data_brokers contributors, MIT licence. The letters, law texts, broker lists and workflow come from this project. <a href="https://github.com/gary23w/f-ck_data_brokers" data-external>github.com/gary23w/f-ck_data_brokers</a></li>
+  <li><strong>f-ck_data_brokers</strong> by The f-ck_data_brokers contributors, MIT licence. The letters, law texts, broker lists and workflow come from this project. <a href="https://github.com/gary23w/f-ck_data_brokers" data-external>github.com/gary23w/f-ck_data_brokers</a></li>
   <li>Broker registries: California Privacy Protection Agency, Oregon Division of Financial Regulation, Texas Secretary of State.</li>
 </ul>
 <h2>Design</h2>

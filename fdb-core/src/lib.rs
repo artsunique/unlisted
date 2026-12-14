@@ -1,4 +1,4 @@
-//! fdb-core: a Rust port of the core of fuck_data_brokers (MIT, The fuck_data_brokers contributors).
+//! fdb-core: a Rust port of the core of f-ck_data_brokers (MIT, The f-ck_data_brokers contributors).
 //!
 //! Profile, the bundled broker list, letters quoting the law of where you live, drafts on disk, a send page,
 //! SMTP sending with an optional keychain password, and the state file with its lock.

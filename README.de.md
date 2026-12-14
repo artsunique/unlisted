@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-„Unlisted“ (Ordner `fdb-rust`) ist ein Rust-Nachbau des Python-Werkzeugs [fuck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) mit grafischer Oberfläche (Tauri 2).
+„Unlisted“ (Ordner `fdb-rust`) ist ein Rust-Nachbau des Python-Werkzeugs [f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) mit grafischer Oberfläche (Tauri 2).
 Das Python-Werkzeug bleibt das produktive Werkzeug. Dieser Prototyp nutzt dieselben Broker-Listen und schreibt
 dieselben Briefe, Zeichen für Zeichen.
 
@@ -122,4 +122,4 @@ Die Broker-Listen in `fdb-core/data/` werden dafür von Hand aus `src/fuck_data_
 
 ## Lizenz
 
-MIT. Texte, Listen und Logik stammen aus fuck_data_brokers (MIT, siehe `LICENSE-ORIGINAL`); siehe `LICENSE`.
+MIT. Texte, Listen und Logik stammen aus f-ck_data_brokers (MIT, siehe `LICENSE-ORIGINAL`); siehe `LICENSE`.

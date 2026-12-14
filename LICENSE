@@ -1,9 +1,9 @@
 MIT License
 
-Copyright (c) 2026 The fuck_data_brokers contributors
+Copyright (c) 2026 The f-ck_data_brokers contributors
 Copyright (c) 2026 The fdb-rust contributors
 
-This is a port of fuck_data_brokers to Rust. The letter texts, the law texts
+This is a port of f-ck_data_brokers to Rust. The letter texts, the law texts
 (fdb-core/src/laws_data.rs), the broker lists (fdb-core/data/) and the logic
 come from that project and stay under its licence, reproduced in
 LICENSE-ORIGINAL.

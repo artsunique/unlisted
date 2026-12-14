@@ -6,7 +6,7 @@
 
 Unlisted is a small desktop app (Rust + Tauri 2) that writes GDPR, CCPA and other privacy-law requests to data
 brokers and sends them from your own mailbox. It is a Rust port of the Python tool
-[fuck_data_brokers](https://github.com/gary23w/f-ck_data_brokers): same broker lists, same letters, character for
+[f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers): same broker lists, same letters, character for
 character.
 
 > **Status: early prototype.** Writing and sending letters works. Reading replies, reminders and form-only brokers
@@ -119,7 +119,7 @@ advice centre or a lawyer.
 
 ## Credits
 
-- [fuck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) by The fuck_data_brokers contributors (MIT):
+- [f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) by The f-ck_data_brokers contributors (MIT):
   letters, law texts, broker lists and workflow.
 - Broker registries: California Privacy Protection Agency, Oregon Division of Financial Regulation, Texas Secretary
   of State.
